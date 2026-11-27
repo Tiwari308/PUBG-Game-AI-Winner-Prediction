@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+
+# Dataset is kept locally because it may exceed GitHub's file limit
+dataset/pubg.csv

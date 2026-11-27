@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2 Score
+Baseline,0.2679,0.3074,-0.0
+LightGBM,0.0598,0.0835,0.9262
+XGBoost,0.0584,0.082,0.9288
